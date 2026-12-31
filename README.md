@@ -1,4 +1,4 @@
-# Analysing Pharmaceutical Sales Data
+# Analysing Pharmaceutical Sales Data Project URL: https://roadmap.sh/projects/pharmaceutical-sales-data
 
 Exploratory analysis of daily pharmaceutical sales (2 January 2014 to 8 October 2019) using pandas and Matplotlib.
  Project URL: https://roadmap.sh/projects/pharmaceutical-sales-data
