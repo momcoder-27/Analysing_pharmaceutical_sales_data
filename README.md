@@ -1,8 +1,7 @@
 # Analysing Pharmaceutical Sales Data
 
 Exploratory analysis of daily pharmaceutical sales (2 January 2014 to 8 October 2019) using pandas and Matplotlib.
-https://www.kaggle.com/code/susmita26/analysing-pharmaceutical-sales-data/
-https://roadmap.sh/projects/pharmaceutical-sales-data
+ Project URL: https://roadmap.sh/projects/pharmaceutical-sales-data
 
 ## Dataset
 `data/salesdaily.csv`, from [Pharma sales data on Kaggle](https://www.kaggle.com/milanzdravkovic/pharma-sales-data).
